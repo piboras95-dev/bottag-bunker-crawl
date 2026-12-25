@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BotTag: Bunker Crawl — Скачать APK и EXE</title>
+  <meta name="description" content="Скачайте BotTag: Bunker Crawl для Android (APK) и Windows (EXE). Управляйте ретро-роботом от первого и третьего лица с механикой передвижения руками в стиле Gorilla Tag." />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="./assets/icon.png" alt="Иконка BotTag" class="brand-icon" />
+        <span>BotTag <span class="brand-sub">Bunker Crawl</span></span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#download">Скачать</a>
+        <a href="#features">Особенности</a>
+        <a href="#controls">Управление</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Godot 4.8 · v1.0.0 · GL Compatibility</p>
+          <h1>Твой робот.<br />Твои руки.<br />Твой бункер.</h1>
+          <p class="lead">
+            Исследуй подземный бетонный бункер за ретро-робота с бирюзовыми очками и гофрированными манипуляторами.
+            Толкайся руками от пола как в <strong>Gorilla Tag</strong> и мгновенно переключай камеру между
+            <strong>1-м лицом</strong> и <strong>видом со стороны</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a id="hero-dl-apk" href="https://github.com/piboras95-dev/bottag-bunker-crawl/releases/download/v1.0.0/BotCrawler.apk" download="BotCrawler.apk" class="btn btn-android" data-dl-label="BotCrawler.apk (Android)">
+              <span>Скачать APK · Android</span>
+              <span class="btn-size">54 МБ</span>
+            </a>
+            <a id="hero-dl-exe" href="https://github.com/piboras95-dev/bottag-bunker-crawl/releases/download/v1.0.0/BotCrawler.exe" download="BotCrawler.exe" class="btn btn-windows" data-dl-label="BotCrawler.exe (Windows)">
+              <span>Скачать EXE · Windows</span>
+              <span class="btn-size">100 МБ</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Android 7.0+ (ARM64 / ARMv7)</span>
+            <span>Windows 10/11 (x86_64)</span>
+            <span>Без установки · Offline</span>
+            <a href="./web/" style="color:var(--cyan);text-decoration:underline;">▶ Играть в браузере</a>
+          </div>
+        </div>
+
+        <div class="showcase" aria-label="Предпросмотр режимов камеры">
+          <div class="showcase-tabs" role="tablist">
+            <button id="tab-fp" class="tab-btn active" type="button" role="tab" aria-selected="true" data-view="fp">
+              1-е лицо (Вид из глаз)
+            </button>
+            <button id="tab-tp" class="tab-btn" type="button" role="tab" aria-selected="false" data-view="tp">
+              3-е лицо (Модель робота)
+            </button>
+          </div>
+          <div class="showcase-frame">
+            <img
+              id="showcase-img"
+              src="./assets/bunker_fpv.jpg"
+              alt="Вид от первого лица: гофрированные руки робота с синими кольцами и ржавыми клешнями в бетонном бункере"
+            />
+          </div>
+          <div class="showcase-caption">
+            <span id="showcase-caption-text">Две гофрированные руки-манипулятора перебирают по бетонному полу в стиле Gorilla Tag.</span>
+            <span id="showcase-badge" class="caption-badge">1-Е ЛИЦО · FOV 74°</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Скачать сборки</h2>
+          <p>Оба файла собраны напрямую из одного проекта на Godot 4.8 с процедурными текстурами, тенями и звуком.</p>
+        </div>
+
+        <div class="download-grid">
+          <article class="dl-card">
+            <div class="dl-top">
+              <div class="dl-title-group">
+                <div class="platform-badge android">APK</div>
+                <div>
+                  <h3>Android</h3>
+                  <div class="dl-file">BotCrawler.apk</div>
+                </div>
+              </div>
+            </div>
+            <ul class="dl-specs">
+              <li><span>Размер файла</span><strong>54 МБ</strong></li>
+              <li><span>Архитектуры</span><strong>arm64-v8a + armeabi-v7a</strong></li>
+              <li><span>Минимум ОС</span><strong>Android 7.0 (API 24)</strong></li>
+              <li><span>Подпись</span><strong>Debug Keystore (тестовая)</strong></li>
+            </ul>
+            <a id="card-dl-apk" href="https://github.com/piboras95-dev/bottag-bunker-crawl/releases/download/v1.0.0/BotCrawler.apk" download="BotCrawler.apk" class="btn btn-android" data-dl-label="BotCrawler.apk">
+              Скачать BotCrawler.apk
+            </a>
+            <div class="install-tip">
+              Откройте скачанный <code>BotCrawler.apk</code> на телефоне и разрешите установку из неизвестных источников.
+            </div>
+          </article>
+
+          <article class="dl-card">
+            <div class="dl-top">
+              <div class="dl-title-group">
+                <div class="platform-badge windows">EXE</div>
+                <div>
+                  <h3>Windows</h3>
+                  <div class="dl-file">BotCrawler.exe</div>
+                </div>
+              </div>
+            </div>
+            <ul class="dl-specs">
+              <li><span>Размер файла</span><strong>100 МБ</strong></li>
+              <li><span>Архитектура</span><strong>Windows x86_64</strong></li>
+              <li><span>Формат</span><strong>Единый файл (Embedded PCK)</strong></li>
+              <li><span>Графика</span><strong>OpenGL 3.3 (GL Compatibility)</strong></li>
+            </ul>
+            <a id="card-dl-exe" href="https://github.com/piboras95-dev/bottag-bunker-crawl/releases/download/v1.0.0/BotCrawler.exe" download="BotCrawler.exe" class="btn btn-windows" data-dl-label="BotCrawler.exe">
+              Скачать BotCrawler.exe
+            </a>
+            <div class="install-tip">
+              Распаковка не нужна — просто запустите <code>BotCrawler.exe</code>. Если появится предупреждение SmartScreen, нажмите «Подробнее → Выполнить в любом случае».
+            </div>
+          </article>
+        </div>
+
+        <details class="checksum-details">
+          <summary>Контрольные суммы SHA-256</summary>
+          <p><strong>BotCrawler.apk:</strong> c8efd6b74774649007b973a3438de0446c232e8036e1107217b7c2c4b901622c</p>
+          <p><strong>BotCrawler.exe:</strong> 913028c453668bcc338bc2e24ad608624d6db9fc201c09afb9edf865408a6fd4</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Что внутри приложения</h2>
+          <p>Персонаж и атмосфера бункера воссозданы по прикреплённым референсам.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-num">01 / ЛОКОМОЦИЯ</div>
+            <h3>Ходьба руками как в Gorilla Tag</h3>
+            <p>При движении джойстиком руки поочерёдно тянутся вперёд, цепляются ржавыми клешнями за бетон и подтягивают корпус с инерцией, пылью и металлическим стуком.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num">02 / КАМЕРА</div>
+            <h3>Переключение 1-е / 3-е лицо</h3>
+            <p>От первого лица видны длинные гофрированные руки (корпус скрыт, но отбрасывает тень!). От третьего — крутите камеру вокруг робота на 360°, чтобы смотреть со стороны.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-num">03 / АРЕНА</div>
+            <h3>Бункер и полигон с рампами</h3>
+            <p>Коридор с люминесцентным светом, кабелями, жёлто-чёрной разметкой, синими дверьми и просторная камера с ящиками, пандусом и платформами для прыжков.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="controls" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Управление</h2>
+          <p>Идентичная механика на телефоне и на компьютере.</p>
+        </div>
+
+        <div class="controls-grid">
+          <div class="control-box">
+            <h3>Android (сенсор)</h3>
+            <div class="ctrl-row"><span>Движение и работа руками</span><kbd>Левый джойстик</kbd></div>
+            <div class="ctrl-row"><span>Поворот / орбита камеры</span><kbd>Свайп по экрану</kbd></div>
+            <div class="ctrl-row"><span>Сменить 1-е / 3-е лицо</span><kbd>КАМЕРА: 1P/3P</kbd></div>
+            <div class="ctrl-row"><span>Толчок двумя руками</span><kbd>ПРЫЖОК</kbd></div>
+            <div class="ctrl-row"><span>Вернуться на старт / звук</span><kbd>СБРОС / ЗВУК</kbd></div>
+          </div>
+
+          <div class="control-box">
+            <h3>Windows (ПК)</h3>
+            <div class="ctrl-row"><span>Движение и работа руками</span><kbd>WASD / Стрелки / Джойстик</kbd></div>
+            <div class="ctrl-row"><span>Поворот / орбита камеры</span><kbd>Перетаскивание мышью / Q, E</kbd></div>
+            <div class="ctrl-row"><span>Зум в режиме 3-го лица</span><kbd>Колёсико мыши</kbd></div>
+            <div class="ctrl-row"><span>Сменить 1-е / 3-е лицо</span><kbd>V / C / Кнопка</kbd></div>
+            <div class="ctrl-row"><span>Прыжок / сброс позиции</span><kbd>Пробел / R</kbd></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>BotTag: Bunker Crawl · v1.0.0 · <a href="https://github.com/piboras95-dev/bottag-bunker-crawl/releases/tag/v1.0.0" style="color:var(--cyan);">GitHub Release</a></span>
+      <span>Собрано на Godot 4.8 (GL Compatibility)</span>
+    </div>
+  </footer>
+
+  <div id="download-toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
