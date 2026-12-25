@@ -4,5 +4,5 @@
 
 - **Сайт для скачивания:** https://piboras95-dev.github.io/bottag-bunker-crawl/
 - **Играть в браузере (WebGL):** https://piboras95-dev.github.io/bottag-bunker-crawl/web/
-- **Скачать Android APK (54 МБ):** https://github.com/piboras95-dev/bottag-bunker-crawl/releases/download/v1.0.0/BotCrawler.apk
-- **Скачать Windows EXE (100 МБ):** https://github.com/piboras95-dev/bottag-bunker-crawl/releases/download/v1.0.0/BotCrawler.exe
+- **Скачать Android APK (54 МБ):** https://piboras95-dev.github.io/bottag-bunker-crawl/downloads/BotCrawler.apk
+- **Скачать Windows EXE (100 МБ):** https://piboras95-dev.github.io/bottag-bunker-crawl/downloads/BotCrawler.exe
